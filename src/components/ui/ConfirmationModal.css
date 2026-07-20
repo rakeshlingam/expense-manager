@@ -1,0 +1,70 @@
+.confirmation-modal__backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 100;
+}
+
+.confirmation-modal {
+  position: fixed;
+  top: 20vh;
+  left: 10%;
+  width: 80%;
+  z-index: 200;
+  padding: 1.5rem;
+  color: white;
+  background-color: #1f1f1f;
+  text-align: center;
+}
+
+.confirmation-modal h2 {
+  margin: 0 0 0.75rem;
+}
+
+.confirmation-modal p {
+  margin: 0 0 1.5rem;
+}
+
+.confirmation-modal__actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.confirmation-modal__button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.5rem 1.25rem;
+}
+
+.confirmation-modal__button--cancel {
+  background-color: #2b7a78;
+  border-color: #2b7a78;
+}
+
+.confirmation-modal__button--cancel:hover {
+  background-color: #236663;
+}
+
+.confirmation-modal__button--confirm {
+  background-color: #b23a48;
+  border-color: #b23a48;
+}
+
+.confirmation-modal__button--confirm:hover {
+  background-color: #972f3d;
+}
+
+@media (min-width: 768px) {
+  .confirmation-modal {
+    left: calc(50% - 20rem);
+    width: 40rem;
+  }
+}
